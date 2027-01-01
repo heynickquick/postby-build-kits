@@ -1,0 +1,13 @@
+{
+  "siteId": "postby",
+  "slug": "nick-saraev-youtube-agentic-workflows",
+  "title": "How Nick Saraev built three YouTube workflows with Claude Code",
+  "pageUrl": "https://postby.ai/teardowns/nick-saraev-youtube-agentic-workflows/",
+  "topic": "video",
+  "version": 1,
+  "model": "claude-sonnet-5-6",
+  "qaModel": "claude-haiku-5-5",
+  "sourceHash": "f41d63646ccdb4c3",
+  "builtAt": "2027-01-01T18:23:26.762Z",
+  "nickname": "Match The Face Angle"
+}
