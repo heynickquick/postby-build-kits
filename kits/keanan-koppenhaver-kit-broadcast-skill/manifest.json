@@ -1,0 +1,12 @@
+{
+  "siteId": "postby",
+  "slug": "keanan-koppenhaver-kit-broadcast-skill",
+  "title": "How Keanan Koppenhaver automates newsletter broadcasts with a Claude Code skill",
+  "pageUrl": "https://postby.ai/teardowns/keanan-koppenhaver-kit-broadcast-skill/",
+  "topic": "newsletter",
+  "version": 1,
+  "model": "claude-sonnet-5-6",
+  "qaModel": "claude-haiku-5-5",
+  "sourceHash": "98bcb15fa7418fc9",
+  "builtAt": "2027-01-01T17:07:37.851Z"
+}
